@@ -1,7 +1,9 @@
-name = "taxsupport"
-pages_build_output_dir = "./dist"
-compatibility_date = "2026-01-01"
-compatibility_flags = ["nodejs_compat"]
-[vars]
-DEMO_MODE = "true"
-LEGAL_APPROVED = "false"
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "taxsupports",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
